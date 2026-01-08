@@ -1,0 +1,50 @@
+body{
+    margin: 0px;
+    text-align: center;
+    background-color:whitesmoke;
+}
+h1{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: xx-large;
+    font-weight: bolder;
+    /* font-variant: small-caps; */
+    color:darkcyan;
+    text-shadow: 2px 2px 2px black;
+}
+h3{
+    font-style: italic;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:darkslateblue;
+}
+.btn{
+    /* height: 200px; */
+    padding:100px;
+    /* width: 200px; */
+    border-radius: 20%;
+    margin:1rem;
+}
+.box-container{
+    display:flex;
+    justify-content: center;
+}
+#red{
+    background-color: rgb(135, 12, 8);
+    border:3px solid rgb(135,12,8);
+}
+#green{
+    background-color: rgb(9,115,23);
+    border:3px solid rgb(9,115,23);
+}
+#yellow{
+    background-color:rgb(232, 211, 56) ;
+    border:3px solid rgb(232, 211, 56) ;
+}
+#blue{
+    background-color: rgb(5,21,115);
+    border: 3px solid rgb(5,21,115);
+
+}
+
+.flash{
+    background-color: white !important;
+}
